@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Cita Médica</title>
+    <link rel="stylesheet" href="editar.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Clínica Fisioterapia </h1>
+    <h2>Registro de Cita</h2>
+
+    <form>
+
+        <!-- Datos del paciente COMPLETOS -->
+        <fieldset>
+            <legend>Datos del Paciente</legend>
+
+            <div class="fila">
+                <div class="campo">
+                    <label>Primer Nombre</label>
+                    <input type="text">
+                </div>
+                <div class="campo">
+                    <label>Segundo Nombre</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="fila">
+                <div class="campo">
+                    <label>Primer Apellido</label>
+                    <input type="text">
+                </div>
+                <div class="campo">
+                    <label>Segundo Apellido</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="fila">
+                <div class="campo">
+                    <label>Tipo de Documento</label>
+                    <select>
+                        <option>Cédula</option>
+                        <option>Tarjeta de Identidad</option>
+                        <option>Pasaporte</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label>Número de Documento</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="fila">
+                <div class="campo">
+                    <label>Fecha de Nacimiento</label>
+                    <input type="date">
+                </div>
+                <div class="campo">
+                    <label>Edad</label>
+                    <input type="number">
+                </div>
+            </div>
+            <div class="fila">
+                <div class="campo">
+                    <label>Teléfono</label>
+                    <input type="text">
+                </div>
+                <div class="campo">
+                    <label>Correo Electrónico</label>
+                    <input type="email">
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Estado de salud -->
+        <fieldset>
+            <legend>Estado de Salud</legend>
+
+            <label>Diagnóstico médico</label>
+            <textarea></textarea>
+            <label>Observaciones</label>
+            <textarea></textarea>
+        </fieldset>
+
+        <!-- Citas previas -->
+        <fieldset>
+            <legend>Citas Previas</legend>
+
+            <label>Fecha última cita</label>
+            <input type="date">
+
+            <label>Tipo de cita realizada</label>
+            <select>
+                <option>Masaje</option>
+                <option>Ejercicio terapéutico</option>
+                <option>Electroterapia</option>
+                <option>Rehabilitación</option>
+            </select>
+        </fieldset>
+
+        <!-- Actividad realizada -->
+        <fieldset>
+            <legend>Actividad en la Cita</legend>
+
+            <label>Tipo de terapia</label>
+            <select>
+                <option>Masaje</option>
+                <option>Ejercicio terapéutico</option>
+                <option>Electroterapia</option>
+                <option>Rehabilitación</option>
+            </select>
+
+            <label>Duración (minutos)</label>
+            <input type="number">
+
+            <label>Descripción detallada</label>
+            <textarea></textarea>
+        </fieldset>
+
+        <!-- Fórmula médica -->
+        <fieldset>
+            <legend>Fórmula Médica</legend>
+
+            <label>Medicamentos recetados</label>
+            <textarea></textarea>
+
+            <label>Recomendaciones</label>
+            <textarea></textarea>
+
+            <label>Próxima cita</label>
+            <input type="date">
+        </fieldset>
+
+        <button type="submit">Guardar Información</button>
+
+    </form>
+</div>
+</body>
+</html>
